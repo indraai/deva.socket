@@ -6,6 +6,6 @@ The Socket Deva
 
 `const socket = require('@indra.ai/socketdeva')`;
 
-Copyright ©2000-2025 Quinn A Michaels; All rights reserved.  
-Legal Signature Required For Lawful Use.  
-Distributed under VLA:42145145912971709058 LICENSE.md
+Copyright ©2000-2025 Quinn Arjuna Michaels; All rights reserved.  
+Owner Signature Required For Lawful Use.  
+Distributed under VLA:20467724524788182887 LICENSE.md

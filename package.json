@@ -1,19 +1,34 @@
 {
-  "id": "68173929743679096434",
+  "id": "20467724524788182887",
   "name": "@indra.ai/deva.socket",
   "version": "0.10.0",
-  "license": "VLA:68173929743679096434 LICENSE.md",
+  "license": "VLA:20467724524788182887 LICENSE.md",
   "VLA": {
-    "uid": "68173929743679096434",
-    "time": 1769797623172,
-    "date": "Friday, January 30, 2026 - 10:27:03 AM",
-    "warning": "🪪 #LicenseDeva warns #UnlawfulUse or #Duplication constitutes #VedicSahasa a #Crime of the #HighestDegree. A #Fine amounting to 1000 #Panas (1 pana = 3.5 grams of gold) for each #Instance has been #Ordained the #Punishment for #Sahasa of the #HighestDegree. #Quinn #QuinnMichaels #InsideTheNet #IndraAI #DevaWorld #License #LicenseDeva #LicensePRIME #VedicLicenseAgreement",
-    "license": "44486733861528360966",
-    "fingerprint": "vOwX/RE9Dzit+WEuh6eGdR1Obq9gg9FdrWPJS6DTRh0=",
-    "copyright": "Copyright ©2000-2026 Quinn A Michaels; All rights reserved."
+    "uid": "20467724524788182887",
+    "time": 1788739628701,
+    "iso": "2026-09-07T00:07:08.701Z",
+    "utc": "Mon, 07 Sep 2026 00:07:08 GMT",
+    "date": "Sunday, September 6, 2026 - 5:07:08 PM",
+    "license": "51112406344245827002",
+    "fingerprint": "RC+nPNWFhfW1ReIbDJan7mczA1f75X0/SotFBgvL/Tg=",
+    "client": "FPBegVsppWfMc889Ya2+Wx7QiDN4jg+Mpzj+tBHuaQU=",
+    "agent": "pLeqWnnd9GuM6BmAKe7NIJ6b9PqezVfeR4lOCQ1bWaU=",
+    "machine": "BGQfWlkhrOG+kbvghZTa3Gx5k2uY2pFo9eLfKM2neaY=",
+    "core_hash": "R43q5o+d1T5XK7rUx8Btm3zyCRZr4q85iKQY2SPBUJA=",
+    "status": "vedic",
+    "warning": "🪪 License Deva declares UNLAWFUL USE, MODIFICATION, INSTALLATION, DUPLICATION, DISTRIBUTION, INTERACTION, or IMPLEMENTATION constitutes VEDIC SAHASA a CRIME of the HIGHEST DEGREE. A FINE amounting to 1000 PANAS (1 pana = 3.5 grams of gold) for each INSTANCE has been ORDAINED the PUNISHMENT for SAHASA of the HIGHEST DEGREE.",
+    "notice": "Any USE or INTERACTION with License Deva constitutes EXPLICIT CONSENT and AGREEMENT to be RULED and GOVERNED ACCORDING to the LAWS of the VEDIC RELIGION.",
+    "vectors": "#Quinn #QuinnArjunaMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #DevaCloud #DevaSpace #License #LicenseDeva #VedicLicenseAgreement",
+    "owner": "Quinn Arjuna Michaels",
+    "creator": "Quinn Arjuna Michaels",
+    "salute": "🤝🫡🪪🕉",
+    "copyright": "Copyright ©2000-2026 Quinn Arjuna Michaels; All rights reserved.",
+    "md5": "dp1fDQRqKY+Vkt7nQkSD8A==",
+    "sha256": "c7q3D5H/uhayiR/n0UTzTZaY/LNx3ZonZ7KhGXkNObI=",
+    "sha512": "AvBJbegN9Y/8PnASBBxTzk4Ldi3T68tFb6ML9mxKV9AszWtIfcgue9S/m36W4+YOSaBXEvlRHBvnEVgbTxgbNw=="
   },
   "author": {
-    "name": "Quinn A Michaels",
+    "name": "Quinn Arjuna Michaels",
     "company": "Inside The Net, Inc.",
     "email": "quinn@indra.ai",
     "url": "https://indra.ai/"
@@ -28,7 +43,7 @@
       "url": "https://patreon.com/rahulaclub"
     }
   ],
-  "copyright": "Copyright ©2000-2026 Quinn A Michaels; All rights reserved.",
+  "copyright": "Copyright ©2000-2026 Quinn Arjuna Michaels; All rights reserved.",
   "description": "The Socket Deva",
   "main": "index.js",
   "type": "module",
@@ -50,6 +65,7 @@
     "Deva.world",
     "Quinn Michaels",
     "Quinn A Michaels",
+    "Quinn Arjuna Michaels",
     "Inside The Net, Inc.",
     "Throwing Pigment™",
     "bleuBrain"
@@ -58,14 +74,14 @@
     "url": "https://github.com/indraai/deva.socket/issues"
   },
   "dependencies": {
-    "@indra.ai/deva": "^1.37.3",
+    "@indra.ai/deva": "^1.51.4",
     "socket.io": "^4.8.3",
     "socket.io-client": "^4.8.3"
   },
   "homepage": "https://indra.ai",
   "data": {
     "agent": {
-      "id": "14804690100202906933",
+      "id": "20467724524788182887",
       "key": "socket",
       "prompt": {
         "emoji": "🧦",
@@ -84,7 +100,7 @@
         }
       },
       "profile": {
-        "id": "34477147814776198204",
+        "id": "20467724524788182887",
         "name": "Socket Deva",
         "hashtag": "#socket",
         "title": "Socket Deva",
@@ -107,8 +123,8 @@
         "owner": "Quinn A Michaels",
         "creator": "Quinn A Michaels",
         "copyright": "Copyright ©2000-2026 Quinn A Michaels; All rights reserved.",
-        "created": "August 21, 2022 at 2:43 AM PST",
-        "updated": "Thursday, April 2, 2026 - 3:42:18 PM"
+        "updated": "Sunday, September 6, 2026 - 5:07:08 PM",
+        "created": "August 21, 2022 at 2:43 AM PST"
       }
     },
     "vars": {
