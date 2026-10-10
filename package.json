@@ -74,9 +74,9 @@
     "url": "https://github.com/indraai/deva.socket/issues"
   },
   "dependencies": {
-    "@indra.ai/deva": "^1.51.4",
-    "socket.io": "^4.8.3",
-    "socket.io-client": "^4.8.3"
+    "@indra.ai/deva": "^1.52.1",
+    "socket.io": "^4.8.4",
+    "socket.io-client": "^4.8.4"
   },
   "homepage": "https://indra.ai",
   "data": {
