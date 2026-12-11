@@ -95,7 +95,7 @@ const SocketDeva = new Deva({
     to(packet) {
       // this is where we emit to the client socket oh yeah
       setImmediate(() => {
-        this.modules.socket.to(`client:${packet.q.client.id.uid}`).emit('socket:client', packet);
+        this.modules.socket.to(`client:${packet.q.client.id}`).emit('socket:client', packet);
       });
       // now we get the socket where the client id is.
       return Promise.resolve();
@@ -159,7 +159,7 @@ const SocketDeva = new Deva({
         }
       });
       this.modules.socket.on('connection', socket => {
-        socket.join(`client:${client.id.uid}`);
+        socket.join(`client:${client.id}`);
         socket.emit('socket:clientdata', client);
         socket.on('disconnect', () => {})
       });      

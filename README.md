@@ -1,10 +1,5 @@
 # SocketDeva
 
-The Socket Deva
-
-`npm i @indra.ai/socketdeva --save-dev`
-
-`const socket = require('@indra.ai/socketdeva')`;
 
 Copyright ©2000-2025 Quinn Michaels; All rights reserved.  
 Owner Signature Required For Lawful Use.  
