@@ -108,8 +108,8 @@ const SocketDeva = new Deva({
     describe: Emit a message to the say event
     ***************/
     emit(event, data) {
+      if (!this.modules.socket) return Promise.resolve();
       this.modules.socket.emit(event, data);
-      return Promise.resolve();
     },
     /**************
     func: event
