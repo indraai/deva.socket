@@ -165,14 +165,6 @@ const SocketDeva = new Deva({
     }
   },
   methods: {},
-  onInit(data, resolve) {
-    const {personal} = this.license(); // get the license config
-    const agent_license = this.info().VLA; // get agent license
-    const license_check = this.license_check(personal, agent_license); // check license
-    // return this.start if license_check passes otherwise stop.
-    this.action('return', `onInit:${data.id.uid}`);
-    return license_check ? this.start(data, resolve) : this.stop(data, resolve);
-  },
   /**************
   func: onReady
   params: none
@@ -181,18 +173,18 @@ const SocketDeva = new Deva({
   ***************/
   onReady(data, resolve) {
     const {VLA} = this.info();
+    const {personal} = this.services();
+    this.vars.port = personal.port;
+    
     this.func.setupSocket(); // setup the main socket connection
     this.func.setupListeners(); // setup the listeners function after socket setup
     
-    this.modules.server.listen(this.config.ports.socket); // listen on the socket port
-    this.prompt(`${this.vars.messages.ready} PORT:${this.config.ports.socket} > VLA:${VLA.uid}`);
+    this.modules.server.listen(this.vars.port); // listen on the socket port
+    this.prompt(`${this.vars.messages.ready} PORT:${this.vars.port} > VLA:${VLA.uid}`);
     this.action('resolve', `onReady:${data.id.uid}`);
+    this.state('valid', `onReady:${data.id.uid}`);
+    this.intent('good', `onReady:${data.id.uid}`);
     return resolve(data);
   },
-  onError(err, data, reject) {
-    this.prompt(this.vars.messages.error);
-    console.log('SocketDeva ERROR', err);
-    return reject(err);
-  }
 });
 export default SocketDeva

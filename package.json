@@ -60,12 +60,9 @@
     "Deva",
     "Socket Deva",
     "Indra.ai",
-    "Deva.space",
-    "Deva.cloud",
     "Deva.world",
     "Quinn Michaels",
     "Quinn A Michaels",
-    "Quinn Arjuna Michaels",
     "Inside The Net, Inc.",
     "Throwing Pigment™",
     "bleuBrain"
@@ -74,7 +71,7 @@
     "url": "https://github.com/indraai/deva.socket/issues"
   },
   "dependencies": {
-    "@indra.ai/deva": "^1.52.1",
+    "@indra.ai/deva": "^1.68.18",
     "socket.io": "^4.8.4",
     "socket.io-client": "^4.8.4"
   },
@@ -128,7 +125,7 @@
       }
     },
     "vars": {
-      "port": 9001,
+      "port": false,
       "messages": {
         "init": "🟠 INIT",
         "start": "🔵 START",
