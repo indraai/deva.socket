@@ -110,6 +110,7 @@ const SocketDeva = new Deva({
     emit(event, data) {
       if (!this.modules.socket) return Promise.resolve();
       this.modules.socket.emit(event, data);
+      return Promise.resolve();
     },
     /**************
     func: event
@@ -118,7 +119,7 @@ const SocketDeva = new Deva({
     ***************/
     event(opts) {
       if (!this.modules.socket) return Promise.resolve();
-      this.modules.socket.emit(event, data);
+      this.modules.socket.emit(opts.event, opts);
       return Promise.resolve();
     },
     setupListeners() {
