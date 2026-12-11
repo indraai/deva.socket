@@ -1,34 +1,34 @@
 {
-  "id": "20467724524788182887",
+  "id": "65680065950288612390",
   "name": "@indra.ai/deva.socket",
   "version": "0.11.6",
-  "license": "VLA:20467724524788182887 LICENSE.md",
+  "license": "VLA:65680065950288612390 LICENSE.md",
   "VLA": {
-    "uid": "20467724524788182887",
-    "time": 1788739628701,
-    "iso": "2026-09-07T00:07:08.701Z",
-    "utc": "Mon, 07 Sep 2026 00:07:08 GMT",
-    "date": "Sunday, September 6, 2026 - 5:07:08 PM",
-    "license": "51112406344245827002",
-    "fingerprint": "RC+nPNWFhfW1ReIbDJan7mczA1f75X0/SotFBgvL/Tg=",
-    "client": "FPBegVsppWfMc889Ya2+Wx7QiDN4jg+Mpzj+tBHuaQU=",
-    "agent": "pLeqWnnd9GuM6BmAKe7NIJ6b9PqezVfeR4lOCQ1bWaU=",
-    "machine": "BGQfWlkhrOG+kbvghZTa3Gx5k2uY2pFo9eLfKM2neaY=",
-    "core_hash": "R43q5o+d1T5XK7rUx8Btm3zyCRZr4q85iKQY2SPBUJA=",
+    "uid": "65680065950288612390",
+    "time": 1797002271414,
+    "iso": "2026-12-11T15:17:51.414Z",
+    "utc": "Fri, 11 Dec 2026 15:17:51 GMT",
+    "date": "Friday, December 11, 2026 - 7:17:51 AM",
+    "license": "57822198268335481054",
+    "fingerprint": "8DM1bRSIAahHu+YZZ0TXd813HGCVgT0PLGwWe/ldSpk=",
+    "client": "0S+OaSZdPWP21+trZakD9WK7j/qQuS691Lw5r0jEGDE=",
+    "agent": "YLNdlUXB2WJxFfCpWnhyFDwmJtXydEnXKSBtjzfqLec=",
+    "machine": "0oILInPOoqSyeCicktnru1gvy472oC0vOFkfCTUMxjs=",
+    "core_hash": "k9vYzG3Uv+HV/fWBEC+QW3/PnAk09R40PGjUVaOK3a4=",
     "status": "vedic",
-    "warning": "🪪 License Deva declares UNLAWFUL USE, MODIFICATION, INSTALLATION, DUPLICATION, DISTRIBUTION, INTERACTION, or IMPLEMENTATION constitutes VEDIC SAHASA a CRIME of the HIGHEST DEGREE. A FINE amounting to 1000 PANAS (1 pana = 3.5 grams of gold) for each INSTANCE has been ORDAINED the PUNISHMENT for SAHASA of the HIGHEST DEGREE.",
-    "notice": "Any USE or INTERACTION with License Deva constitutes EXPLICIT CONSENT and AGREEMENT to be RULED and GOVERNED ACCORDING to the LAWS of the VEDIC RELIGION.",
-    "vectors": "#Quinn #QuinnArjunaMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #DevaCloud #DevaSpace #License #LicenseDeva #VedicLicenseAgreement",
-    "owner": "Quinn Arjuna Michaels",
-    "creator": "Quinn Arjuna Michaels",
-    "salute": "🤝🫡🪪🕉",
-    "copyright": "Copyright ©2000-2026 Quinn Arjuna Michaels; All rights reserved.",
-    "md5": "dp1fDQRqKY+Vkt7nQkSD8A==",
-    "sha256": "c7q3D5H/uhayiR/n0UTzTZaY/LNx3ZonZ7KhGXkNObI=",
-    "sha512": "AvBJbegN9Y/8PnASBBxTzk4Ldi3T68tFb6ML9mxKV9AszWtIfcgue9S/m36W4+YOSaBXEvlRHBvnEVgbTxgbNw=="
+    "warning": "⚡️ Deva declares UNLAWFUL ACQUISITION, USE, MODIFICATION, INSTALLATION, DUPLICATION, DISTRIBUTION, INTERACTION, or IMPLEMENTATION constitutes VEDIC SAHASA a CRIME of the HIGHEST DEGREE. A FINE amounting to 1000 PANAS (1 pana = 3.5 grams of gold) for each INSTANCE has been ORDAINED the PUNISHMENT for SAHASA of the HIGHEST DEGREE.",
+    "notice": "Any USE or INTERACTION with Deva constitutes YOUR EXPLICIT CONSENT and AGREEMENT to be GOVERNED according to the LAWS of the 🕉VEDIC RELIGION and 🇺🇸THE UNITED STATES OF AMERICA.",
+    "vectors": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #License #LicenseDeva #VedicLicenseAgreement",
+    "owner": "Quinn Michaels",
+    "creator": "Quinn Michaels",
+    "salute": "🤝🫡🪪🕉🇺🇸",
+    "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
+    "md5": "uG84tq50o88B48Lq5hjG2w==",
+    "sha256": "Cln9v6yNwex35kTvGKkXZcLDusDz4RA4FMvd8VtuQO0=",
+    "sha512": "AlLh+RrpUUE4zrXLU7wdpBlO+mF9BOkM8SMyonMDsGgfLWhwvtoLCmi/c69Klj1M8m2ml75FkBQwpbvDVb03cA=="
   },
   "author": {
-    "name": "Quinn Arjuna Michaels",
+    "name": "Quinn Michaels",
     "company": "Inside The Net, Inc.",
     "email": "quinn@indra.ai",
     "url": "https://indra.ai/"
@@ -43,7 +43,7 @@
       "url": "https://patreon.com/rahulaclub"
     }
   ],
-  "copyright": "Copyright ©2000-2026 Quinn Arjuna Michaels; All rights reserved.",
+  "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
   "description": "The Socket Deva",
   "main": "index.js",
   "type": "module",
@@ -78,7 +78,7 @@
   "homepage": "https://indra.ai",
   "data": {
     "agent": {
-      "id": "20467724524788182887",
+      "id": "65680065950288612390",
       "key": "socket",
       "prompt": {
         "emoji": "🧦",
@@ -97,7 +97,7 @@
         }
       },
       "profile": {
-        "id": "20467724524788182887",
+        "id": "65680065950288612390",
         "name": "Socket Deva",
         "hashtag": "#socket",
         "title": "Socket Deva",
@@ -113,15 +113,15 @@
         "layout": "default",
         "color": "rgb(32,78,207)",
         "bgcolor": "rgb(0,0,0)",
-        "emoji": "/devas/socket/emoji.png",
-        "avatar": "/devas/socket/avatar.png",
-        "image": "/devas/socket/image.png",
-        "background": "/devas/socket/background.png",
-        "owner": "Quinn A Michaels",
-        "creator": "Quinn A Michaels",
-        "copyright": "Copyright ©2000-2026 Quinn A Michaels; All rights reserved.",
-        "updated": "Sunday, September 6, 2026 - 5:07:08 PM",
-        "created": "August 21, 2022 at 2:43 AM PST"
+        "emoji": "/assets/emoji.png",
+        "avatar": "/assets/avatar.png",
+        "image": "/assets/image.png",
+        "background": "/assets/background.png",
+        "owner": "Quinn Michaels",
+        "creator": "Quinn Michaels",
+        "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
+        "created": "August 21, 2022 at 2:43 AM PST",
+        "updated": "Friday, December 11, 2026 - 7:17:51 AM PST"
       }
     },
     "vars": {
@@ -137,40 +137,10 @@
         "error": "❌ SOCKET DEVA ERROR!",
         "config": "🔧 Configure socket..."
       },
-      "live": {
-        "profile": "deva",
-        "max_tokens": 50,
-        "words": 25,
-        "history": [],
-        "max_chats": 5,
-        "page_token": ""
-      },
       "ask": {
         "history": []
       },
-      "reply": {
-        "profile": "deva",
-        "max_tokens": 300,
-        "words": 100,
-        "history": []
-      },
-      "comment": {
-        "profile": "deva",
-        "max_tokens": 300,
-        "words": 100,
-        "history": []
-      },
-      "art": {
-        "history": []
-      },
-      "context": {
-        "uid": "generating uid",
-        "status": "getting status",
-        "info": "getting info",
-        "feature": "accessing feature",
-        "issue": "has issues",
-        "help": "asking for help"
-      }
+      "context": {}
     }
   }
 }
