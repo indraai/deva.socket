@@ -121,32 +121,32 @@ const SocketDeva = new Deva({
       return Promise.resolve();
     },
     setupListeners() {
-      this.listen('devacore:prompt', packet => {
-        this.func.emit(`devacore:prompt`, packet);
+      this.listen(this.events.prompt, packet => {
+        this.func.emit(this._events.prompt, packet);
       });
-      this.listen('devacore:context', packet => {
-        this.func.emit(`devacore:context`, packet);
+      this.listen(this.events.context, packet => {
+        this.func.emit(this._events.context, packet);
       });
-      this.listen('devacore:zone', packet => {
-        this.func.emit(`devacore:zone`, packet);
+      this.listen(this._events.zone, packet => {
+        this.func.emit(this._events.zone, packet);
       });
-      this.listen('devacore:feature', packet => {
-        this.func.emit(`devacore:feature`, packet);
+      this.listen(this._events.feature, packet => {
+        this.func.emit(this._events.feature, packet);
       });
-      this.listen('devacore:action', packet => {
-        this.func.emit(`devacore:action`, packet);
+      this.listen(this._events.action, packet => {
+        this.func.emit(this._events.action, packet);
       });
-      this.listen('devacore:state', packet => {
-        this.func.emit(`devacore:state`, packet);
+      this.listen(this._events.state, packet => {
+        this.func.emit(this._events.state, packet);
       });
-      this.listen('devacore:intent', packet => {
-        this.func.emit(`devacore:intent`, packet);
+      this.listen(this._events.intent, packet => {
+        this.func.emit(this._events.intent, packet);
       });
-      this.listen('devacore:belief', packet => {
-        this.func.emit(`devacore:intent`, packet);
+      this.listen(this._events.belief, packet => {
+        this.func.emit(this._events.belief, packet);
       });
-      this.listen('devacore:error', packet => {
-        this.func.emit(`devacore:error`, packet);
+      this.listen(this._events.error, packet => {
+        this.func.emit(this._events.error, packet);
       });
     },
     setupSocket() {
@@ -165,6 +165,17 @@ const SocketDeva = new Deva({
     }
   },
   methods: {},
+  /**************
+  func: onStop
+  params: data, resolve
+  describe: The onStop function closes the socket then hands of to this.close.
+  ***************/
+  onStop(data, resolve) {
+    const {socket} = this.modules;
+    if (!socket) return this.close(data, resolve);
+    return socket.close().then(() => this.close(data, resolve), () => this.close(data, resolve));
+  },
+  
   /**************
   func: onReady
   params: none
