@@ -126,6 +126,15 @@
     },
     "vars": {
       "port": false,
+      "checkpoints": [
+        "license",
+        "report",
+        "legal",
+        "security",
+        "support",
+        "services",
+        "systems"
+      ],
       "messages": {
         "init": "🟠 INIT",
         "start": "🔵 START",
