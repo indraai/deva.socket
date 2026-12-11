@@ -152,11 +152,10 @@ const SocketDeva = new Deva({
       
       // setup checkpoint listeners
       for (const key of this.vars.checkpoints) {
-          this.listen(`${key}:checkpoint`, packet => {
+        this.listen(`${key}:checkpoint`, packet => {
             this.func.emit(`${key}:checkpoint`, packet);
-          });
-        }
-      },
+        });
+      }
     },
     setupSocket() {
       const client = this.client();
