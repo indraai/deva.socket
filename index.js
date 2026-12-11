@@ -117,14 +117,15 @@ const SocketDeva = new Deva({
     describe: send the value to a the key event
     ***************/
     event(opts) {
-      this.modules.socket.emit(opts.event, opts);
+      if (!this.modules.socket) return Promise.resolve();
+      this.modules.socket.emit(event, data);
       return Promise.resolve();
     },
     setupListeners() {
-      this.listen(this.events.prompt, packet => {
+      this.listen(this._events.prompt, packet => {
         this.func.emit(this._events.prompt, packet);
       });
-      this.listen(this.events.context, packet => {
+      this.listen(this._events.context, packet => {
         this.func.emit(this._events.context, packet);
       });
       this.listen(this._events.zone, packet => {
